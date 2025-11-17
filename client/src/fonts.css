@@ -1,0 +1,5 @@
+@font-face {
+  font-family: "rx100";
+  src: url("/src/assets/fonts/RX100-Regular.woff2") format("woff2"),
+    url("/src/assets/fonts/RX100-Regular.woff") format("woff");
+}
